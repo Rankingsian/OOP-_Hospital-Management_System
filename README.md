@@ -4,7 +4,7 @@
 # COPY THIS REPO #
 
 # Clone the repository (like adding a PPA)
-git clone [https://github.com/chankjen/POOP.git](https://github.com/chankjen/POOP.git)
+git clone [https://github.com/Rankingsian/OOP-_Hospital-Management_System.git](https://github.com/Rankingsian/OOP-_Hospital-Management_System.g)
 
 
   # 🐧 Hospital Management System: Python OOP Adventure with Ubuntu Vibes
